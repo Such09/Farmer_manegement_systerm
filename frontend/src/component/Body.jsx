@@ -156,9 +156,9 @@ const Body = () => {
                             and financial support directly to those who need it most.
                         </p>
 
-                        <button className='text-white font-medium bg-green-800 rounded w-fit px-2 py-1 mt-2 ml-4 active:scale-95'>
+                        {/* <button className='text-white font-medium bg-green-800 rounded w-fit px-2 py-1 mt-2 ml-4 active:scale-95'>
                             Learn More →
-                        </button>
+                        </button> */}
                     </div>
 
                     {/* Popular crops */}
@@ -204,45 +204,6 @@ const Body = () => {
                             </div>
                         </div>
                     </div>
-
-                    {/* <div className='flex flex-col gap-3'>
-                        <div className='flex flex-col gap-1'>
-                            <h1 className='text-lg md:text-2xl font-bold'>Why is AgriConnect Important?</h1>
-                            <p className='font-sans text-lg'>AgriConnect is designed to make life easier for farmers and to improve the efficiency of agriculture in India.
-                                By using this system, farmers can get their subsidies faster, apply for loans without hassle,
-                                and access real-time information on things like weather and market prices.
-                                It’s like giving every farmer a digital identity that ensures they don’t miss out on any benefits.
-                            </p>
-                        </div>
-
-                        <div className='flex flex-col gap-1'>
-                            <h1 className='font-bold'>How It Helps Farmers</h1>
-                            <p className='font-sans text-lg'>AgriStack is like having a helping hand for farmers, making their lives less complicated.
-                                It ensures they can access subsidies, crop insurance, and loans without running from office to office.
-                                With real-time updates on market prices and weather forecasts,
-                                farmers can make better decisions about when to sow, sell, or save their crops.
-                            </p>
-                        </div>
-                    </div> */}
-
-                    {/* Fertilizer information */}
-                    {/* <div className='flex flex-col gap-3'>
-                        <div className='flex flex-col gap-1'>
-                            <h1 className='text-lg md:text-2xl font-bold'>Use of Fertilizer?</h1>
-                            <p className='font-sans text-lg'>AgriConnect provides farmers with useful information about the proper use of fertilizers.
-                                Through this platform, farmers can learn about different types of fertilizers,
-                                their benefits, and the correct quantity required for different crops. It also provides information about when and how fertilizers should be applied to achieve better crop growth and maintain soil health.
-                                Farmers can learn about chemical and organic fertilizers and choose the most suitable option according to their crop and soil requirements.
-                                This information helps farmers avoid excessive or incorrect fertilizer use, reduce farming costs, and improve crop production. Overall,
-                                AgriConnect helps farmers use fertilizers safely, effectively, and efficiently.
-                            </p>
-                        </div>
-
-                        <div className='h-72 w-full'>
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2KVhNwXm4Bqq0skZMlKwuI-w16KnlAcvf_OqqK_GOqg&s=10" alt=""
-                                className='h-72 w-2/3 object-cover' />
-                        </div>
-                    </div> */}
                 </div>
 
                 {/* AD section */}

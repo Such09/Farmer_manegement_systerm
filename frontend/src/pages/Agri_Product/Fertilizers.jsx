@@ -1,8 +1,10 @@
 import axios from 'axios';
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const Fertilizers = () => {
   const [fertilizerData, setFertilizerData] = useState();
+  const navigate = useNavigate();
 
   // fetch data
   const getData = async () => {
@@ -56,7 +58,9 @@ const Fertilizers = () => {
                   </p>
 
                   <div className="w-full justify-center mt-1 flex items-center gap-2 border-t border-green-100 pt-3 text-sm font-semibold text-green-700">
-                    <span>Fertilizer Product</span>
+                    <button onClick={() => navigate(`/app/fertilizerinfo`, { state: { info: item } })}>
+                      View Details
+                    </button>
                   </div>
 
                 </div>
@@ -67,7 +71,6 @@ const Fertilizers = () => {
 
       </div>
     </div>
-
   )
 }
 

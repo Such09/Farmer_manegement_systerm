@@ -29,6 +29,8 @@ import Crop_mandi_price from './pages/Crop_mandi_price.jsx'
 import Weather_info from './pages/Weather_info.jsx'
 import Massages from './admin/pages/Massages.jsx'
 import ResponceToMessage from './admin/pages/ResponceToMessage.jsx'
+import { Fertilizer_info } from './pages/Agri_Product/Fertilizer_info.jsx'
+import { Seeds_info } from './pages/Agri_Product/Seeds_info.jsx'
 
 
 const router = createBrowserRouter(
@@ -53,6 +55,8 @@ const router = createBrowserRouter(
         <Route path='update_crop_record' element={<UpdateCropRecord />} />
         <Route path='mandi_price' element={<Crop_mandi_price />} />
         <Route path='weather_info' element={<Weather_info />} />
+        <Route path='fertilizerinfo' element={<Fertilizer_info />} />
+        <Route path='seedinfo' element={<Seeds_info />} />
       </Route>
 
       {/* Admin */}

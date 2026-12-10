@@ -1,8 +1,10 @@
 import axios from 'axios';
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const Seeds = () => {
   const [seedData, setSeedData] = useState();
+  const navigate = useNavigate();
 
   // fetch data
   const getData = async () => {
@@ -22,7 +24,6 @@ const Seeds = () => {
 
   return (
     <div className="min-h-screen w-full bg-green-50/50 px-5 py-8 sm:px-8">
-
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 
         {
@@ -54,7 +55,9 @@ const Seeds = () => {
                     </p>
 
                     <div className="w-full mt-1 flex justify-center items-center gap-2 border-t border-green-100 pt-3 text-sm font-semibold text-green-700">
-                      <span>Seeds Product</span>
+                      <button onClick={() => navigate(`/app/seedinfo`, { state: { info: item } }) }>
+                        View Details
+                      </button>
                     </div>
                   </div>
                 </div>

@@ -353,9 +353,6 @@ const Profile = () => {
                   <h1 className="text-2xl font-bold text-green-800">
                     Notifications
                   </h1>
-                  <p className="mt-1 text-sm text-gray-500">
-                    Stay informed about important updates and responses.
-                  </p>
                 </div>
 
                 <div className="h-12 w-12 flex items-center justify-center rounded-xl bg-green-100 text-2xl">
