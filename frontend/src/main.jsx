@@ -8,7 +8,6 @@ import Body from './component/Body.jsx'
 // import Home_page from './component/Home_page.jsx'
 import Profile from './pages/Profile.jsx'
 import Contact from './pages/Contact.jsx'
-import Help from './pages/Help.jsx'
 import Crop from './pages/Crop.jsx'
 import Login from './pages/Login.jsx'
 import Search from './pages/Search.jsx'
@@ -45,7 +44,6 @@ const router = createBrowserRouter(
         <Route path='' element={<Body />} />
         <Route path='profile' element={<Profile />} />
         <Route path='contact' element={<Contact />} />
-        <Route path='help' element={<Help />} />
         <Route path='crop' element={<Crop />} />
         <Route path='search' element={<Search />} />
         <Route path='scan' element={<ScanCrop />} />

@@ -43,6 +43,7 @@ const Navbar = () => {
 
                 {/* Website */}
                 <div className='hidden w-full md:flex justify-end gap-6'>
+                   
                     {/* Search bar */}
                     <form onSubmit={searchHandler} className='hidden md:flex w-1/2'>
                         <input type="search" placeholder='search crops....' name='brand'
@@ -66,11 +67,11 @@ const Navbar = () => {
                 </div>
             </div>
 
-            <div className='hidden h-10 w-full px-5 md:flex items-center gap-6 justify-start bg-indigo-950'>
-                <Link to={`/app/fertilizer`} className='text-white font-medium hover:text-orange-500'>Fertilizers</Link>
-                <Link to={`/app/seed`} className='text-white font-medium hover:text-orange-500'>Seeds</Link>
-                <Link to={`/app/add_crop`} className='text-white font-medium hover:text-orange-500'>Add Crop</Link>
-                <Link to={`/app/scan`} className='text-white font-medium hover:text-orange-500'>Scan Crop</Link>
+            <div className='flex h-10 w-full px-2 md:px-5 items-center gap-3 md:gap-6 justify-start bg-indigo-950'>
+                <Link to={`/app/fertilizer`} className='text-white text-sm font-semibold md:text-base md:font-medium hover:text-orange-500'>Fertilizers</Link>
+                <Link to={`/app/seed`} className='text-white text-sm font-semibold md:text-base md:font-medium hover:text-orange-500'>Seeds</Link>
+                <Link to={`/app/add_crop`} className='text-white text-sm font-semibold md:text-base md:font-medium hover:text-orange-500'>Add Crop</Link>
+                <Link to={`/app/scan`} className='hidden md:flex text-white text-sm font-semibold md:text-base md:font-medium hover:text-orange-500'>Scan Crop</Link>
             </div>
 
             {/* Mobile */}
@@ -89,9 +90,6 @@ const Navbar = () => {
 
                         <Link to={`/app/contact`} onClick={() => setIsProfileClick(!isProfileClick)}
                             className='font-medium py-1 rounded-lg px-2 hover:bg-green-50'>Contact</Link>
-
-                        <Link to={`/app/help`} onClick={() => setIsProfileClick(!isProfileClick)}
-                            className='font-medium py-1 rounded-lg px-2 hover:bg-green-50'>Help</Link>
         
                     </div>
 

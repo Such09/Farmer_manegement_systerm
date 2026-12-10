@@ -9,7 +9,7 @@ const Body = () => {
             {/* Hero Section */}
             <div className='h-72 w-full'>
                 <img src={hero} alt=""
-                    className='h-full w-full object-cover' />
+                    className='h-full w-full object-cover'/>
             </div>
 
             {/* Features */}

@@ -3,10 +3,7 @@ import { Seeds } from "../model/seedModel.js";
 
 // Fertilizer
 export const fertilizers = async (req, res) => {
-    console.log('hello 1');
     try {
-        console.log('hello 2');
-        
         const fertilizerData = await Fertilizer.find()
 
         return res.status(200).json({
