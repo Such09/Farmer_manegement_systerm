@@ -11,7 +11,8 @@ const allowedOrigins = [
 ]
 
 app.use(cors({
-    origin: allowedOrigins,
+    // origin: allowedOrigins,
+    origin: 'http://localhost:5173',
     credentials: true
 }));
 

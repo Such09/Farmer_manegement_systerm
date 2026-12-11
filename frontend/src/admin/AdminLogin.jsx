@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom';
 import { Sprout, Mail, Lock, Eye, EyeOff, ShieldCheck } from "lucide-react";
 import logo from '../accets/logo.png';
+import { successtoast } from '../util/tost';
 
 const AdminLogin = () => {
     const [isResister, setIsResister] = useState(false);
@@ -27,7 +28,8 @@ const AdminLogin = () => {
 
         try {
             const response = await axios.post(`https://farmer-manegement-systerm.onrender.com/farmer/login_admin`, loginInputs, { withCredentials: true })
-
+            
+            successtoast(response.data.message)
             if (response.status == 200)
                 navigate(`/admin_app`, { replace: true })
 

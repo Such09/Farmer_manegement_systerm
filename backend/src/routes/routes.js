@@ -27,6 +27,7 @@ import { userMessage } from "../controller/contactContro.js";
 import { cropRates } from "../controller/crop_Rate.js";
 import { weatherData } from "../controller/weather_info.js";
 import { messages } from "../controller/Admin_controller/massaging.js";
+import { crops, farmers } from "../controller/Admin_controller/total.js";
 
 
 const router = Router();
@@ -93,5 +94,9 @@ router.get(`/farmer_data`, farmersData);
 
 // Get farmer queries - messages
 router.get('/messages', messages);
+
+// total Farmer
+router.get(`/total_farmer`, farmers);
+router.get(`/total_crop`, crops);
 
 export { router }

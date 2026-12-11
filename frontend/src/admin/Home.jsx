@@ -8,8 +8,7 @@ const Home = () => {
     <div className="min-h-screen w-full flex flex-col">
         <Ad_Navbar />
         <Outlet />
-        {/* <Body /> */}
-        <Footer />
+        
     </div>
   )
 }

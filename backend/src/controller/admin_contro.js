@@ -61,16 +61,16 @@ export const loginAdmin = async (req, res) => {
         // Set cookies on Brower
         res.cookie("accessToken", accessToken, {
             httpOnly: true,
-            secure: false,      // false ? access HTTP & HTTPS : only HTTPS
-            sameSite: 'lax',
-            maxAge: 5 * 60 * 1000
+            secure: true,      // false ? access HTTP & HTTPS : only HTTPS
+            sameSite: 'none',
+            maxAge: 60 * 60 * 1000
         })
 
         res.cookie("refreshToken", refreshToken, {
             httpOnly: true,
-            secure: false,
-            sameSite: 'lax',
-            maxAge: 10 * 60 * 1000
+            secure: true,
+            sameSite: 'none',
+            maxAge: 24 * 60 * 60 * 1000
         })
 
         // Save refreshToken is Database
@@ -78,7 +78,7 @@ export const loginAdmin = async (req, res) => {
         await admin.save();
 
         return res.status(200).json({
-            message: "user longin successfully."
+            message: "longin successfully."
         })
 
     } catch (error) {
@@ -122,14 +122,14 @@ export const logoutAdmin = async (req, res) => {
         // Remove cookies from Broser
         res.clearCookie("accessToken", {
             httpOnly: true,
-            secure: false,
-            sameSite: "lax"
+            secure: true,
+            sameSite: "none"
         });
 
         res.clearCookie("refreshToken", {
             httpOnly: true,
-            secure: false,
-            sameSite: "lax"
+            secure: true,
+            sameSite: "none"
         });
 
         return res.status(200).json({

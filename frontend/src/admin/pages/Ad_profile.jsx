@@ -80,7 +80,6 @@ const Ad_profile = () => {
         }
     }
 
-
     return (
         <div className="min-h-screen w-full bg-linear-to-br from-green-50 via-white to-emerald-100 p-4 md:p-8">
 
@@ -151,10 +150,8 @@ const Ad_profile = () => {
 
                         <div className="my-2 border-t border-gray-100"></div>
 
-                        <button
-                            onClick={() => logout()}
-                            className="flex w-full items-center gap-3 rounded-lg px-4 py-3 text-left font-medium text-red-600 transition hover:bg-red-50"
-                        >
+                        <button onClick={() => logout()}
+                            className="flex w-full items-center gap-3 rounded-lg px-4 py-3 text-left font-medium text-red-600 transition hover:bg-red-50">
                             <span>↪</span>
                             Logout
                         </button>
@@ -277,10 +274,7 @@ const Ad_profile = () => {
                                     <label className="mb-1.5 block text-sm font-semibold text-gray-700">
                                         Password
                                     </label>
-                                    <input
-                                        type="password"
-                                        placeholder="Create a strong password"
-                                        name="password"
+                                    <input type="password" placeholder="Create a strong password" name="password"
                                         onChange={resisterInfo}
                                         value={resisterInput.password}
                                         required
@@ -292,10 +286,8 @@ const Ad_profile = () => {
                                     </p>
                                 </div>
 
-                                <button
-                                    type="submit"
-                                    className="mt-2 h-12 w-full rounded-lg bg-green-700 font-semibold text-white shadow-md transition hover:bg-green-800 active:scale-[0.98]"
-                                >
+                                <button type="submit"
+                                    className="mt-2 h-12 w-full rounded-lg bg-green-700 font-semibold text-white shadow-md transition hover:bg-green-800 active:scale-[0.98]">
                                     + Create Admin
                                 </button>
 
