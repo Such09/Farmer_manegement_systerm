@@ -49,7 +49,7 @@ export const loginAdmin = async (req, res) => {
         const match = await bcrypt.compare(password, admin.password)  // Compare password
 
         if (!match) {                       // admin enter wrong password
-            res.status(400).json({
+            return res.status(400).json({
                 message: "something went wrong"
             });
         }        
@@ -107,7 +107,7 @@ export const logoutAdmin = async (req, res) => {
             })
         }
 
-        const admin = await Admin.findById({ _id: info.id });
+        const admin = await Admin.findById( info.id );
 
         if(!admin){
             return res.status(400).json({
@@ -116,7 +116,7 @@ export const logoutAdmin = async (req, res) => {
         }
 
         // Remove refreshToken
-        admin.refreshToken = "";
+        admin.refreshToken = null;
         admin.save();
 
         // Remove cookies from Broser
