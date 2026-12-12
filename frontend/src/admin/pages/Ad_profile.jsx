@@ -13,6 +13,7 @@ const Ad_profile = () => {
     const profile = async () => {
         try {
             const res = await axios.get(`https://farmer-manegement-systerm.onrender.com/farmer/ad_profile`, { withCredentials: true })
+            
             setData(res.data.user);
             // console.log(res.data);
         } catch (error) {

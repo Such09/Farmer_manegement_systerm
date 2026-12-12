@@ -19,9 +19,9 @@ export const updateAccessToken = async (req, res, next) => {
 
         res.cookie("accessToken", accessToken, {
             httpOnly: true,
-            secure: false,      // false ? access HTTP & HTTPS : only HTTPS
-            sameSite: 'lax',
-            maxAge: 5 * 60 * 1000
+            secure: true,      // false ? access HTTP & HTTPS : only HTTPS
+            sameSite: 'none',
+            maxAge: 60 * 60 * 1000
         })
 
         req.user = info;
